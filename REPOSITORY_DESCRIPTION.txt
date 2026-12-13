@@ -1,0 +1,1 @@
+OpenMP C++ implementation of the composite trapezoidal rule, comparing a critical section with reduction and measuring thread scalability.
